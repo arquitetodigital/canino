@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estrela Pet — Ensaio de Natal do seu pet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff8ec;color:#17351f;line-height:1.45}
+.wrap{max-width:620px;margin:auto;padding:18px 16px 96px}.badge{display:inline-block;background:#14532d;color:#fff;padding:6px 12px;border-radius:999px;font-weight:700;font-size:14px}
+h1{font-size:clamp(31px,8vw,46px);line-height:1.05;margin:12px 0 8px}h1 span{color:#b91c1c}.sub{font-size:18px;margin:0 0 14px}
+img.hero{width:100%;border-radius:20px;box-shadow:0 12px 35px #0003}
+.pricebox{background:#14532d;color:#fff;border-radius:18px;padding:16px;margin:16px 0;text-align:center}
+.pricebox .big{font-size:30px;font-weight:900}.pricebox p{margin:4px 0 0;font-size:15px}
+h2{font-size:22px;margin:24px 0 10px}.themes,.packs{display:grid;gap:10px}.themes{grid-template-columns:1fr 1fr}
+button{font:inherit;cursor:pointer}.themes button,.packs button{border:2px solid #d8c9a8;background:#fff;color:#17351f;border-radius:14px;padding:13px;font-weight:700;text-align:left}
+.themes button.on,.packs button.on{border-color:#14532d;background:#e9f7ec;box-shadow:0 0 0 2px #14532d33}
+.packs button{display:flex;justify-content:space-between;align-items:center}.packs .price{font-size:22px;font-weight:900;color:#14532d;white-space:nowrap}
+.cta{display:block;width:100%;text-align:center;background:#16a34a;color:#fff;border:0;font-weight:800;font-size:19px;padding:17px;border-radius:16px;margin:18px 0 8px;box-shadow:0 8px 20px #16a34a55;text-decoration:none}
+.small{text-align:center;font-size:14px;color:#52665a;margin:6px 0}.note{background:#fef3c7;border:1px dashed #d4a017;border-radius:14px;padding:12px;font-size:14px;margin-top:22px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff8ecf2;padding:10px 16px;border-top:1px solid #eadfc8}.sticky .cta{max-width:588px;margin:auto}
+</style><script>
+/* PIXEL ESTRELA PET: trocar COLOCAR_ID_DO_PIXEL pelo ID numerico do conjunto de dados.
+   Enquanto nao trocar, nada carrega e a pagina funciona normal. */
+const PIXEL_ID='COLOCAR_ID_DO_PIXEL';
+if(/^\d+$/.test(PIXEL_ID)){
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init',PIXEL_ID);
+  fbq('track','PageView');
+  fbq('track','ViewContent',{content_name:'Estrela Pet - previa gratis',content_category:'Ensaio pet com IA',value:19.90,currency:'BRL'});
+}
+</script>
+</head><body><main class="wrap">
+<span class="badge">🎄 Prévia grátis · você só paga se amar</span>
+<h1>Seu pet num <span>cartão de Natal</span> de verdade</h1>
+<p class="sub">Ensaio com IA a partir de uma foto simples do celular. Você vê <b>1 prévia grátis</b> antes de pagar.</p>
+<img class="hero" src="estrela_pet_cartao_natal_4x5.jpg" alt="Antes e depois: seu pet num cartão de Natal">
+<img class="hero" style="margin-top:14px" src="estrela_pet_mulher_pet_natal_9x16.jpg" alt="Você e seu pet no cartão de Natal">
+
+<div class="pricebox">
+<div>Ensaio completo a partir de</div>
+<div class="big">R$ 19,90</div>
+<p>3 fotos R$ 19,90 · 8 fotos R$ 39,90 · 15 fotos R$ 69,90<br>Pagamento no Pix, só depois de aprovar a prévia.</p>
+</div>
+
+<h2>1. Escolha o tema</h2>
+<div class="themes" id="themes"></div>
+
+<h2>2. Qual pacote você pretende fazer se amar a prévia?</h2>
+<div class="packs" id="packs"></div>
+
+<a class="cta zap-link" href="https://wa.me/5531997743168?text=Oi%21%20Vi%20a%20p%C3%A1gina%20do%20Estrela%20Pet%20e%20o%20pre%C3%A7o%20a%20partir%20de%20R%24%2019%2C90%20%F0%9F%90%BE%20Quero%20a%20pr%C3%A9via%20gr%C3%A1tis%20do%20ensaio%20do%20meu%20pet.%0ATema%3A%2001%20Natalino%0ASe%20eu%20amar%20a%20pr%C3%A9via%2C%20pretendo%20o%20pacote%3A%20Essencial%20%C2%B7%203%20fotos%20%E2%80%94%20R%24%2019%2C90%0AJ%C3%A1%20vou%20mandar%20a%20foto%20do%20meu%20pet%20agora%20pra%20pr%C3%A9via%20%F0%9F%93%B8">💬 Pedir minha prévia grátis</a>
+<p class="small">Prévia em até 20 minutos após a foto · Ensaio completo no mesmo dia após o Pix · 1 prévia grátis por pet</p>
+<p class="small">Serve para cachorro, gato, passarinho e outros pets de casa. É um ensaio criado com IA a partir da sua foto.</p>
+
+<p class="note">💡 Ao abrir o WhatsApp, já anexa a foto do seu pet na conversa — é dela que sai sua prévia grátis.</p>
+</main>
+<div class="sticky"><a class="cta zap-link" style="margin:0" href="https://wa.me/5531997743168?text=Oi%21%20Vi%20a%20p%C3%A1gina%20do%20Estrela%20Pet%20e%20o%20pre%C3%A7o%20a%20partir%20de%20R%24%2019%2C90%20%F0%9F%90%BE%20Quero%20a%20pr%C3%A9via%20gr%C3%A1tis%20do%20ensaio%20do%20meu%20pet.%0ATema%3A%2001%20Natalino%0ASe%20eu%20amar%20a%20pr%C3%A9via%2C%20pretendo%20o%20pacote%3A%20Essencial%20%C2%B7%203%20fotos%20%E2%80%94%20R%24%2019%2C90%0AJ%C3%A1%20vou%20mandar%20a%20foto%20do%20meu%20pet%20agora%20pra%20pr%C3%A9via%20%F0%9F%93%B8">💬 Pedir minha prévia grátis</a></div>
+<script>
+const temas=[["01 Natalino 🎄","01 Natalino"],["02 Aniversário do Pet 🎂","02 Aniversário do Pet"],["03 Estúdio 📸","03 Estúdio"],["04 Jardim 🌸","04 Jardim"],["05 Dono + Pet ❤️","05 Dono + Pet"],["06 Homenagem 🕊️","06 Homenagem"]];
+const pacotes=[["Essencial · 3 fotos","R$ 19,90"],["Completo ⭐ · 8 fotos","R$ 39,90"],["Premium · 15 fotos","R$ 69,90"]];
+let tema=temas[0][1], pacote=pacotes[0][0]+" — "+pacotes[0][1];
+function montar(id,itens,aoEscolher){
+  const box=document.getElementById(id);
+  itens.forEach((item,i)=>{
+    const b=document.createElement('button');
+    b.innerHTML = id==='packs' ? '<span>'+item[0]+'</span><span class="price">'+item[1]+'</span>' : item[0];
+    if(i===0)b.className='on';
+    b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');aoEscolher(item)};
+    box.appendChild(b);
+  });
+}
+function atualizarLinks(){
+  const msg='Oi! Vi a página do Estrela Pet e o preço a partir de R$ 19,90 🐾 Quero a prévia grátis do ensaio do meu pet.\nTema: '+tema+'\nSe eu amar a prévia, pretendo o pacote: '+pacote+'\nJá vou mandar a foto do meu pet agora pra prévia 📸';
+  const href='https://wa.me/5531997743168?text='+encodeURIComponent(msg);
+  document.querySelectorAll('.zap-link').forEach(a=>a.href=href);
+}
+montar('themes',temas,item=>{tema=item[1];atualizarLinks()});
+montar('packs',pacotes,item=>{pacote=item[0]+" — "+item[1];atualizarLinks()});
+atualizarLinks();
+document.querySelectorAll('.zap-link').forEach(a=>a.addEventListener('click',()=>{
+  if(window.fbq)fbq('track','Lead',{content_name:tema+' | '+pacote,content_category:'Clique WhatsApp Estrela Pet',value:parseFloat((pacote.match(/[\d.,]+/)||['19.90'])[0].replace('.','').replace(',','.'))||19.90,currency:'BRL'});
+}));
+</script></body></html>
